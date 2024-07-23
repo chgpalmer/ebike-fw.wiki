@@ -10,8 +10,12 @@
 |[davidmolony/MESC_Firmware](https://github.com/davidmolony/MESC_Firmware)|GPL|STM32|STM IDE/freeRTOS||769|
 |[am32-firmware/AM32](https://github.com/am32-firmware/AM32)|GPL|STM32/AT32|Keil IDE|no RTOS|2247|
 |[EBiCS/EBiCS_Firmware](https://github.com/EBiCS/EBiCS_Firmware)|GPL|STM32|STM IDE|no RTOS|2605|
-|[simplefoc/Arduino-FOC](https://github.com/simplefoc/Arduino-FOC)|MIT|Arduino|Arduino IDE|
+|[simplefoc/Arduino-FOC](https://github.com/simplefoc/Arduino-FOC)|MIT|Arduino/STM/ESP32|Arduino IDE|
 
 *main.c #lines indicates how monolithic/modularised the project is.
+
 Note that none of these use Zephyr. Most of these don't have any specific OS and implement main loops in main, and some implement FreeRTOS/ChibiOS.
+
 All of the STM based ones use the STM HAL/LL libraries.
+
+simplefoc/Arduino-FOC
