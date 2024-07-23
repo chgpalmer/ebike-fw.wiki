@@ -5,3 +5,4 @@
 |https://github.com/davidmolony/MESC_Firmware|GPL|STM||
 |https://github.com/am32-firmware/AM32|GPL|Keil||
 |https://github.com/EBiCS/EBiCS_Firmware|GPL|STM||
+|https://github.com/bitdump/BLHeli|GPL|||
