@@ -1,12 +1,12 @@
 # Other projects:
-|repo|license|frameworks|comments|
-|---|---|---|---|
-|https://github.com/vedderb/bldc|GPL|bazel/Qt Creator project/ChibiOS||
-|https://github.com/davidmolony/MESC_Firmware|GPL|STM IDE/freeRTOS||
-|https://github.com/am32-firmware/AM32|GPL|Keil IDE|no RTOS|
-|https://github.com/EBiCS/EBiCS_Firmware|GPL|STM IDE|no RTOS|
-|https://github.com/neoxic/ESCape32|GPL|CMake|no RTOS|
-|https://github.com/emmebrusa/TSDZ2-Smart-EBike-1|GPL|Make|no RTOS|
-|https://github.com/esden/open-bldc|GPL|Make|no RTOS|
-|https://github.com/EFeru/hoverboard-firmware-hack-FOC|GPL|Make||
-|https://github.com/simplefoc/Arduino-FOC|MIT|Arduino IDE|
+|repo|license|platform|frameworks|comments|
+|---|---|---|---|---|
+|https://github.com/vedderb/bldc|GPL|?|bazel/Qt Creator project/ChibiOS||
+|https://github.com/davidmolony/MESC_Firmware|STM32|GPL|STM IDE/freeRTOS||
+|https://github.com/am32-firmware/AM32|GPL|STM32/AT32|Keil IDE|no RTOS|
+|https://github.com/EBiCS/EBiCS_Firmware|?|GPL|STM IDE|no RTOS|
+|https://github.com/neoxic/ESCape32|GPL|?|CMake|no RTOS|
+|https://github.com/emmebrusa/TSDZ2-Smart-EBike-1|STM8|GPL|Make|no RTOS|
+|https://github.com/esden/open-bldc|GPL|?|Make|no RTOS|
+|https://github.com/EFeru/hoverboard-firmware-hack-FOC|GPL|?|Make||
+|https://github.com/simplefoc/Arduino-FOC|MIT|Arduino|Arduino IDE|
