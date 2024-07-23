@@ -5,7 +5,7 @@
 |https://github.com/davidmolony/MESC_Firmware|GPL|STM32|STM IDE/freeRTOS||
 |https://github.com/am32-firmware/AM32|GPL|STM32/AT32|Keil IDE|no RTOS|
 |https://github.com/EBiCS/EBiCS_Firmware|GPL|?|STM IDE|no RTOS|
-|https://github.com/neoxic/ESCape32|GPL|?|CMake|no RTOS|
+|https://github.com/neoxic/ESCape32|GPL|STM/AT/GD32|CMake|no RTOS|
 |https://github.com/emmebrusa/TSDZ2-Smart-EBike-1|GPL|STM8|Make|no RTOS|
 |https://github.com/esden/open-bldc|GPL|?|Make|no RTOS|
 |https://github.com/EFeru/hoverboard-firmware-hack-FOC|GPL|?|Make||
