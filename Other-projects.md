@@ -1,12 +1,7 @@
 # Other projects:
-## Generic ESC firmware
-### VESC firmware
-https://github.com/vedderb/bldc
-### MESC
-https://github.com/davidmolony/MESC_Firmware
-## Drone firmware
-### Betaflight
-https://github.com/betaflight/betaflight
-## eBike firmware
-### EBiCS
-https://github.com/EBiCS/EBiCS_Firmware
+|repo|license|frameworks|comments|
+|---|---|---|---|
+|https://github.com/vedderb/bldc|GPL|||
+|https://github.com/davidmolony/MESC_Firmware|GPL|STM||
+|https://github.com/am32-firmware/AM32|GPL|Keil||
+|https://github.com/EBiCS/EBiCS_Firmware|GPL|STM||
