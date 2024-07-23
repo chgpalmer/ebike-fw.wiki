@@ -2,15 +2,15 @@
 |repo|license|platform|frameworks|comments|main.c*|
 |---|---|---|---|---|---|
 |[danielnilsson9/bbs-fw](https://github.com/danielnilsson9/bbs-fw)|GPL|BBSHD/BBS02/TSDZ2|||91|
-|[esden/open-bldc](https://github.com/esden/open-bldc)|GPL|STM32|Make|no RTOS|109|
-|[emmebrusa/TSDZ2-Smart-EBike-1](https://github.com/emmebrusa/TSDZ2-Smart-EBike-1)|GPL|STM8|Make|no RTOS|119|
+|[esden/open-bldc](https://github.com/esden/open-bldc)|GPL|STM32|Make||109|
+|[emmebrusa/TSDZ2-Smart-EBike-1](https://github.com/emmebrusa/TSDZ2-Smart-EBike-1)|GPL|STM8|Make||119|
 |[vedderb/bldc](https://github.com/vedderb/bldc)|GPL|STM32|bazel/Qt Creator project/ChibiOS||367|
 |[simplefoc/Arduino-FOC](https://github.com/simplefoc/Arduino-FOC)|MIT|Arduino/STM/ESP32|Arduino IDE|library|626|
 |[EFeru/hoverboard-firmware-hack-FOC](https://github.com/EFeru/hoverboard-firmware-hack-FOC)|GPL|STM/GD32|Make||654|
-|[neoxic/ESCape32](https://github.com/neoxic/ESCape32)|GPL|STM/AT/GD32|CMake|no RTOS|731|
+|[neoxic/ESCape32](https://github.com/neoxic/ESCape32)|GPL|STM/AT/GD32|CMake||731|
 |[davidmolony/MESC_Firmware](https://github.com/davidmolony/MESC_Firmware)|GPL|STM32|STM IDE/freeRTOS||769|
-|[am32-firmware/AM32](https://github.com/am32-firmware/AM32)|GPL|STM32/AT32|Keil IDE|no RTOS|2247|
-|[EBiCS/EBiCS_Firmware](https://github.com/EBiCS/EBiCS_Firmware)|GPL|STM32|STM IDE|no RTOS|2605|
+|[am32-firmware/AM32](https://github.com/am32-firmware/AM32)|GPL|STM32/AT32|Keil IDE||2247|
+|[EBiCS/EBiCS_Firmware](https://github.com/EBiCS/EBiCS_Firmware)|GPL|STM32|STM IDE||2605|
 
 *main.c #lines indicates how monolithic/modularised the project is.
 
