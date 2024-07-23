@@ -1,5 +1,5 @@
 # Other projects:
-|repo|license|platform|frameworks|comments|F|main.c*|
+|repo|license|platform|frameworks|comments|F|#|
 |---|---|---|---|---|---|---|
 |[danielnilsson9/bbs-fw](https://github.com/danielnilsson9/bbs-fw)|GPL|BBSHD/BBS02/TSDZ2||||91|
 |[esden/open-bldc](https://github.com/esden/open-bldc)|GPL|STM32|Make|||109|
@@ -12,7 +12,8 @@
 |[am32-firmware/AM32](https://github.com/am32-firmware/AM32)|GPL|STM32/AT32|Keil IDE|||2247|
 |[EBiCS/EBiCS_Firmware](https://github.com/EBiCS/EBiCS_Firmware)|GPL|STM32|STM IDE|||2605|
 
-*main.c #lines indicates how monolithic/modularised the project is.
+# = main.c #lines indicates how monolithic/modularised the project is.
+F = field weakening support
 
 Note that none of these use Zephyr. Most of these don't have any specific OS and implement main loops in main, and some implement FreeRTOS/ChibiOS.
 
