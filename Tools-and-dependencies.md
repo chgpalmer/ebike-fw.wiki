@@ -11,6 +11,7 @@ My personal approach will be:
 ### Zephyr
 It's what the cool kids are using these days.
 * Provides RTOS, HAL and drivers
+* Driver APIs are generic
 * Vendor agnostic
 * Wide architecture support (arm/x86/riscv/mips/...)
 * Highly configurable/modular
