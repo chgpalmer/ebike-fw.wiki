@@ -1,4 +1,4 @@
-# Other projects:
+# BLDC/FOC projects:
 |repo|license|platform|frameworks|build|F|#|
 |---|---|---|---|---|---|---|
 |[danielnilsson9/bbs-fw](https://github.com/danielnilsson9/bbs-fw)|GPL|BBSHD/BBS02/TSDZ2|custom HAL|Make||91|
@@ -27,3 +27,12 @@ F = field weakening support
 Given the basic logic in these projects is simple but porting is difficult, it's unsurprising there is so much fragmentation as it's simpler to write separate and new firmware than to integrate into an existing project.
 
 The solution seems to be to write something vendor and board agnostic with automated testing, e.g this is a perfect candidate for using Zephyr.
+
+# Artery
+
+|repo|comment|
+|---|---|
+|[ArteryTek](https://github.com/ArteryTek)|ArteryTek github|
+|[ArteryTek/AT32F413_Firmware_Library](https://github.com/ArteryTek/AT32F413_Firmware_Library)|Artery AT32F413 firmware library|
+|[feilongfl/hal_artery](https://github.com/feilongfl/hal_artery/)|Tools to refactor Artery HAL into Zephyr compatible module?|
+|[WeActStudio/ArduinoCore-AT32F4](https://github.com/WeActStudio/ArduinoCore-AT32F4)|Arduino "core" for Artery|
