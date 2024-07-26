@@ -1,24 +1,28 @@
 # Other projects:
-|repo|license|platform|frameworks|comments|F|#|
+|repo|license|platform|frameworks|build|F|#|
 |---|---|---|---|---|---|---|
-|[danielnilsson9/bbs-fw](https://github.com/danielnilsson9/bbs-fw)|GPL|BBSHD/BBS02/TSDZ2||||91|
-|[esden/open-bldc](https://github.com/esden/open-bldc)|GPL|STM32|Make|||109|
-|[emmebrusa/TSDZ2-Smart-EBike-1](https://github.com/emmebrusa/TSDZ2-Smart-EBike-1)|GPL|STM8|Make||y|119|
-|[vedderb/bldc](https://github.com/vedderb/bldc)|GPL|STM32|bazel/Qt Creator project/ChibiOS|||367|
-|[simplefoc/Arduino-FOC](https://github.com/simplefoc/Arduino-FOC)|MIT|Arduino/STM/ESP32|Arduino IDE|library||626|
-|[EFeru/hoverboard-firmware-hack-FOC](https://github.com/EFeru/hoverboard-firmware-hack-FOC)|GPL|STM/GD32|Make||y|654|
-|[neoxic/ESCape32](https://github.com/neoxic/ESCape32)|GPL|STM/AT/GD32|CMake|||731|
-|[davidmolony/MESC_Firmware](https://github.com/davidmolony/MESC_Firmware)|GPL|STM32|STM IDE/freeRTOS||y|769|
-|[am32-firmware/AM32](https://github.com/am32-firmware/AM32)|GPL|STM32/AT32|Keil IDE|||2247|
-|[EBiCS/EBiCS_Firmware](https://github.com/EBiCS/EBiCS_Firmware)|GPL|STM32|STM IDE|||2605|
+|[danielnilsson9/bbs-fw](https://github.com/danielnilsson9/bbs-fw)|GPL|BBSHD/BBS02/TSDZ2|custom HAL|Make||91|
+|[esden/open-bldc](https://github.com/esden/open-bldc)|GPL|STM32|libopencm3|Make||109|
+|[emmebrusa/TSDZ2-Smart-EBike-1](https://github.com/emmebrusa/TSDZ2-Smart-EBike-1)|GPL|STM8|stm8SPL|Make|y|119|
+|[vedderb/bldc](https://github.com/vedderb/bldc)|GPL|STM32|custom HAL/ChibiOS|bazel||367|
+|[simplefoc/Arduino-FOC](https://github.com/simplefoc/Arduino-FOC)|MIT|Arduino/STM/ESP32|Arduino IDE|||626|
+|[EFeru/hoverboard-firmware-hack-FOC](https://github.com/EFeru/hoverboard-firmware-hack-FOC)|GPL|STM/GD32|STM HAL|Make|y|654|
+|[neoxic/ESCape32](https://github.com/neoxic/ESCape32)|GPL|STM/AT/GD32|libopencm3|CMake||731|
+|[davidmolony/MESC_Firmware](https://github.com/davidmolony/MESC_Firmware)|GPL|STM32|STM HAL/freeRTOS|STM32CubeMX|y|769|
+|[am32-firmware/AM32](https://github.com/am32-firmware/AM32)|GPL|STM32/AT32|custom HAL|Keil IDE||2247|
+|[EBiCS/EBiCS_Firmware](https://github.com/EBiCS/EBiCS_Firmware)|GPL|STM32|STM HAL|Make||2605|
 
 ```
 \# = main.c lines, indicates how monolithic/modularised the project is.
 F = field weakening support
 ```
 
-Note that none of these use Zephyr. Most of these don't have any specific OS and implement main loops in main, and some implement FreeRTOS/ChibiOS.
+## Thoughts
+* All projects implement similar things (FOC, field weakening etc.)
+* Some projects are inherently non-portable as they use Vendor specific HAL
+* Other projects have custom generic HALs.
+* No obvious testing infrastructure
 
-All of the STM based ones use the STM HAL/LL libraries.
+Given the basic logic in these projects is simple but porting is difficult, it's unsurprising there is so much fragmentation as it's simpler to write separate and new firmware than to integrate into an existing project.
 
-simplefoc/Arduino-FOC
+The solution seems to be to write something vendor and board agnostic with automated testing, e.g this is a perfect candidate for using Zephyr.
