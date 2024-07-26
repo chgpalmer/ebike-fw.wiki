@@ -34,5 +34,6 @@ The solution seems to be to write something vendor and board agnostic with autom
 |---|---|
 |[ArteryTek](https://github.com/ArteryTek)|ArteryTek github|
 |[ArteryTek/AT32F413_Firmware_Library](https://github.com/ArteryTek/AT32F413_Firmware_Library)|Artery AT32F413 firmware library|
-|[feilongfl/hal_artery](https://github.com/feilongfl/hal_artery/)|Tools to refactor Artery HAL into Zephyr compatible module?|
+|[feilongfl/hal_artery](https://github.com/feilongfl/hal_artery/)|Zephyr module for Artery HAL (at32f43x)|
+|[chang196700/zephyr_hal_artery](https://github.com/chang196700/zephyr_hal_artery)|Zephyr module for Artery HAL (at32f403a_407)|
 |[WeActStudio/ArduinoCore-AT32F4](https://github.com/WeActStudio/ArduinoCore-AT32F4)|Arduino "core" for Artery|
