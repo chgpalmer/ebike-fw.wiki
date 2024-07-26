@@ -22,6 +22,7 @@ F = field weakening support
 * Some projects are inherently non-portable as they use Vendor specific HAL
 * Other projects have custom generic HALs.
 * No obvious testing infrastructure
+* Application code and board/hardware closely coupled
 
 Given the basic logic in these projects is simple but porting is difficult, it's unsurprising there is so much fragmentation as it's simpler to write separate and new firmware than to integrate into an existing project.
 
