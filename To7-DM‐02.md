@@ -8,6 +8,7 @@ Processor is: ARTERY AT32F413CBT7 (DM02)
 |Datasheet|https://www.arterychip.com/download/DS/DS_AT32F413_V2.02_EN.pdf|
 |Reference manual|https://www.arterychip.com/download/RM/RM_AT32F413_EN_V2.04.pdf|
 |Porting|https://www.arterychip.com/download/MG/MG0003_Migrating_from_SXX32F103_to_AT32F413_EN_V2.0.1.pdf|
+|Porting|https://www.[arterychip.com/download/MG/MG0012_Migrating_from_AT32F403_to_AT32F413_EN_V2.0.1.pdf|
 
 It does seem to have an FPU
 Not an STM32
