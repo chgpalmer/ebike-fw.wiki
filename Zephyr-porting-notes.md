@@ -18,3 +18,10 @@ STM32 Zephyr flash driver uses STM32 Vendor library (packaged into Zephyr module
 ## GD32 case study
 
 Very similar to STM32, except instead of accessing flash registers by sticking it in `device->data`, it is accessed directly from `FMC_CTL0` which is defined by GD HAL (depending on which specific SoC is used).
+
+## Pin controller
+
+|link|descr|
+|---|---|
+|[zephyrproject.org/latest/hardware/pinctrl](https://docs.zephyrproject.org/latest/hardware/pinctrl/index.html)|Description of pin controller|
+|[dts/st/f4/stm32f401c(b-c)ux-pinctrl.dtsi](https://github.com/zephyrproject-rtos/hal_stm32/blob/f1317150eac951fdd8259337a47cbbc4c2e6d335/dts/st/f4/stm32f401c(b-c)ux-pinctrl.dtsi)|pin controller dtsi file|
