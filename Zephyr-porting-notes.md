@@ -13,6 +13,8 @@ STM32 Zephyr flash driver uses STM32 Vendor library (packaged into Zephyr module
 
 **Q) Are there examples that are lazier and only use Zephyr driver as thin wrapper for underlying driver? That would be easier to implement for AT32... And in theory it only need to be done for the drivers that are required anyway (just GPIO/PWM?)**
 
+`i2c_ll_stm32_v1.c` and `spi_ll_stm32.c` both do more low level calls, but there's still a lot of driver code in Zephyr.
+
 ## GD32 case study
 
 Very similar to STM32, except instead of accessing flash registers by sticking it in `device->data`, it is accessed directly from `FMC_CTL0` which is defined by GD HAL (depending on which specific SoC is used).
