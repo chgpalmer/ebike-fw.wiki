@@ -11,7 +11,4 @@ STM32 Zephyr flash driver uses STM32 Vendor library (packaged into Zephyr module
 |[soc/st/stm32/stm32f4x/soc.h](https://github.com/zephyrproject-rtos/zephyr/blob/main/soc/st/stm32/stm32f4x/soc.h)|Zephyr SoC which includes `stm32f4xx.h` from Zephyr module, which includes `stm32f401xc.h` which has `[flash controller CSRs](https://github.com/zephyrproject-rtos/hal_stm32/blob/f1317150eac951fdd8259337a47cbbc4c2e6d335/stm32cube/stm32f4xx/soc/stm32f401xc.h#L245) and [memory map](https://github.com/zephyrproject-rtos/hal_stm32/blob/f1317150eac951fdd8259337a47cbbc4c2e6d335/stm32cube/stm32f4xx/soc/stm32f401xc.h#L699)|
 |[drivers/flash/flash_stm32.c](https://github.com/zephyrproject-rtos/zephyr/blob/main/drivers/flash/flash_stm32.c)|STM32 flash driver which includes Vendor STM32 code via `soc.h` plus specific headers like `stm32_ll_bus.h` which were added to include path by module. Also defines `DT_DRV_COMPAT st_stm32_flash_controller` which links to binding/dts. `DEVICE_DT_INST_DEFINE` sets `device->data` to `flash_data`, which has pointer to flash controller CSR from STM32 library. Then the flash API implementation uses that for `write`, `read`, `erase`, etc.|
 
-
-
-
-1. get vendor's HAL and LL
+**Q) Are there examples that are lazier and only use Zephyr driver as thin wrapper for underlying driver? That would be easier to implement for AT32... And in theory it only need to be done for the drivers that are required anyway (just GPIO/PWM?)**
