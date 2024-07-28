@@ -21,7 +21,8 @@ Very similar to STM32, except instead of accessing flash registers by sticking i
 
 ## Pin controller
 
-|link|descr|
-|---|---|
-|[zephyrproject.org/latest/hardware/pinctrl](https://docs.zephyrproject.org/latest/hardware/pinctrl/index.html)|Description of pin controller|
-|[dts/st/f4/stm32f401c(b-c)ux-pinctrl.dtsi](https://github.com/zephyrproject-rtos/hal_stm32/blob/f1317150eac951fdd8259337a47cbbc4c2e6d335/dts/st/f4/stm32f401c(b-c)ux-pinctrl.dtsi)|pin controller dtsi file|
+Peripheral drivers like UART need to drive pins. As everything Zephyr, these are abstracted. Pins are defined as part of the pin controller in `board.dts` (generally included from something like `board-pinctrl.dtsi`). Peripherals in `board.dts` set `pinctrl-0` property to reference some pin set in `board-pinctrl.dtsi` like `uart_default`.
+
+Pins are defined `board-pinctrl.dtsi` using SoC specific macros e.g from `dt-bindings/pinctrl/stm32f1-pinctrl.h`.
+
+Github user chang196700 has already done this for some other AT SoC: [dt-bindings/pinctrl/at32f403avgt7-pinctrl.h](https://github.com/chang196700/zephyr_hal_artery/blob/main/include/dt-bindings/pinctrl/at32f403avgt7-pinctrl.h). STM32 repository has [genpinctrl.py](https://github.com/zephyrproject-rtos/hal_stm32/blob/main/scripts/genpinctrl/genpinctrl.py) and so does [gigadevice](https://github.com/zephyrproject-rtos/hal_gigadevice/blob/main/scripts/gd32pinctrl.py), so it seems possible to convert STM-like pins to a header file.
